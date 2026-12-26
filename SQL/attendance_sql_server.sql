@@ -1,5 +1,5 @@
 /* =====================================================================
-   Team 5 - Employee Attendance and Workforce Reporting  (T-SQL / SQL Server)
+   Employee Attendance and Workforce Reporting  (T-SQL / SQL Server)
    Run top to bottom in SSMS. Edit the folder path in section 2 first.
    Attendance % = (PRESENT + LATE) / (expected days - LEAVE - NO_RECORD) * 100
    ===================================================================== */
