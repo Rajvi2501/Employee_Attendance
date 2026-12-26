@@ -1,6 +1,6 @@
 # Attendance Calculation and Modelling Assumptions
 
-**Project:** Employee Attendance and Workforce Reporting (Team 5)
+**Project:** Employee Attendance and Workforce Reporting
 **Data:** employees.csv (35 employees), departments.csv (5 departments), attendance.csv (525 rows)
 **Period covered:** 1 May 2026 to 15 May 2026 (15 calendar days)
 
